@@ -1,6 +1,6 @@
 # Rotas do Backend
 
-GET("antiscam/index.html")
+GET("/backend")
 return index
 
 POST("antiscam/index/backend/ask")
