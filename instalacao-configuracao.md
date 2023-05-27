@@ -6,5 +6,5 @@ Para utilizar o banco de dados é necessário utilizar os comandos:
 python manage.py makemigrations
 python manage.py migrate
 
-#Para inicializar a aplicação
+# Para inicializar a aplicação
 python manage.py run server
