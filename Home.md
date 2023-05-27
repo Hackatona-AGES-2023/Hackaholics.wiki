@@ -2,6 +2,12 @@
 
 Aqui está toda a documentação envolvida do projeto!
 
+Contexto  
+
+Diariamente, inúmeros e-mails suspeitos, mensagens via WhatsApp e SMS de remetentes que se passam por empresas e links duvidosos são direcionados a milhares de usuários. Os golpes virtuais viraram rotina na vida de todos que utilizam da internet. O quão difícil pode ser reconhecer uma mensagem como golpe?  
+
+Para responder essa pergunta, foi criada o PROTEC , com o objetivo de trazer mais segurança para todos os usuários, a partir de um algoritmo que identifica golpes e links maliciosos que possam prejudicar a sua privacidade. 
+
 O projeto consiste em receber uma mensagem copiada e colada em um bloco de texto para que, posteriormente, possa ser avaliada por uma IA, se apresenta elementos indicadores de golpe. São avaliadas alguns índices da mensagem enviada como a menção à dinheiro, a prazos, links e dados pessoais da pessoa a qual recebeu a mensagem.
 
 # Documentação do negócio
