@@ -1,4 +1,4 @@
-Welcome to the Hackaholics wiki!
+# Welcome to the Hackaholics wiki!
 
 Aqui está toda a documentação envolvida do projeto!
 
