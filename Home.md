@@ -1,4 +1,4 @@
-# Welcome to the Hackaholics wiki!
+# Bem-vindo ao repositório do time Hackaholic
 
 Aqui está toda a documentação envolvida do projeto!
 
