@@ -11,3 +11,4 @@
 # Arquitetura
 
 O projeto tanto no front-end quanto no back-end foi desenvolvido utilizando Python e o framework Django.
+![Untitled Diagram drawio](https://github.com/Hackatona-AGES-2023/Hackaholics/assets/99997402/73838d03-b0c1-45ff-8ceb-b0dd5a719987)
