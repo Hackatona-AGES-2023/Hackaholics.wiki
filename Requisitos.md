@@ -8,11 +8,11 @@
 [![](https://img.shields.io/badge/Instalação-000000?style=for-the-badge&logo=markdown&logoColor=white)](instalacao)
 [![](https://img.shields.io/badge/Configuração-000000?style=for-the-badge&logo=markdown&logoColor=white)](configuracao)
 
-User Stories 
+User Stories Formato
 
 Formato de referência:  Eu, como [AUTOR], gostaria de [AÇÃO] para [FUNCIONALIDADE] 
 
-User Stories 
+# User Stories 
 
 US01 – Eu, como usuário, gostaria de enviar a mensagem que acho suspeita para receber de volta um aviso se há a possibilidade de ser um golpe. 
 
