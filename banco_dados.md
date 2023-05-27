@@ -1,1 +1,2 @@
-# Banco de Dados relacional Django Models. O banco de dados guarda as informações refernetes às mensagens. As informações poderão ser disponibilizá-das posteriormente para melhorar a aplicação e a outros órgãos que tiverem interesse.
+# Banco de Dados relacional Django Models. 
+O banco de dados guarda as informações refernetes às mensagens. As informações poderão ser disponibilizá-das posteriormente para melhorar a aplicação e a outros órgãos que tiverem interesse.
