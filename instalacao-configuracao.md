@@ -10,4 +10,4 @@ python manage.py makemigrations
 python manage.py migrate
 
 # Para inicializar a aplicação
-python manage.py run server
+python manage.py runserver
